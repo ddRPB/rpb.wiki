@@ -1,1 +1,0 @@
-The ddRPB Technical Documentation contains a reference information covering all development aspects of the system. This manual is written for versions 1.0.x.y of the ddRPB software components.
